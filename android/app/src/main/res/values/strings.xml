@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name = "app_name">xtent</string>
+<string name="facebook_app_id">162914933552813</string>
+<string name="fb_login_protocol_scheme">fb162914933552813</string>
+<string name="facebook_client_token">8bfc5053c36d7b9833bbac38e7420a4e</string>
+</resources>
